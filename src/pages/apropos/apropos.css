@@ -1,0 +1,84 @@
+
+.apropos {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* Titre principal */
+.apropos h1 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 30px;
+  color: #00bcd4;
+  position: relative;
+}
+
+.apropos h1::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #00bcd4;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+/* Sous-titres */
+.apropos h2 {
+  margin-top: 30px;
+  font-size: 24px;
+  color: #222;
+  border-left: 5px solid #00bcd4;
+  padding-left: 10px;
+}
+
+.apropos h3 {
+  margin-top: 25px;
+  font-size: 20px;
+  color: #00bcd4;
+}
+
+/* Paragraphes */
+.apropos p {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+/* Effet au survol */
+.apropos:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.apropos {
+  padding: 40px;
+  line-height: 1.6;
+}
+
+.apropos h2 {
+  margin-top: 30px;
+  color: #00bcd4;
+}*/
